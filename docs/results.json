@@ -1,0 +1,116 @@
+{
+  "primary": {
+    "samples": 186,
+    "train": 148,
+    "test": 38,
+    "best": "Lasso",
+    "table": [
+      {
+        "Model": "Baseline (mean)",
+        "CV RMSE": 7.285,
+        "Test RMSE": 6.514,
+        "Test R2": -0.076
+      },
+      {
+        "Model": "Linear",
+        "CV RMSE": 6.222,
+        "Test RMSE": 5.63,
+        "Test R2": 0.197
+      },
+      {
+        "Model": "Ridge",
+        "CV RMSE": 6.201,
+        "Test RMSE": 5.616,
+        "Test R2": 0.2
+      },
+      {
+        "Model": "Lasso",
+        "CV RMSE": 6.17,
+        "Test RMSE": 5.534,
+        "Test R2": 0.224
+      }
+    ]
+  },
+  "second": {
+    "samples": 175,
+    "train": 140,
+    "test": 35,
+    "best": "Lasso",
+    "table": [
+      {
+        "Model": "Baseline (mean)",
+        "CV RMSE": 13.955,
+        "Test RMSE": 13.873,
+        "Test R2": -0.055
+      },
+      {
+        "Model": "Linear",
+        "CV RMSE": 8.018,
+        "Test RMSE": 9.137,
+        "Test R2": 0.543
+      },
+      {
+        "Model": "Ridge",
+        "CV RMSE": 7.967,
+        "Test RMSE": 9.113,
+        "Test R2": 0.545
+      },
+      {
+        "Model": "Lasso",
+        "CV RMSE": 7.878,
+        "Test RMSE": 9.252,
+        "Test R2": 0.531
+      }
+    ]
+  },
+  "silhouette": {
+    "2": 0.39,
+    "3": 0.376,
+    "4": 0.378,
+    "5": 0.398,
+    "6": 0.361,
+    "7": 0.338,
+    "8": 0.296,
+    "9": 0.301,
+    "10": 0.199
+  },
+  "clusters": [
+    {
+      "Cluster": 0,
+      "Size": 37,
+      "Study_Hours": 7.81,
+      "Attendance": -6.25,
+      "Assignments_Score": -0.41,
+      "Exam_Score": 8.72,
+      "Projects_Score": -9.86
+    },
+    {
+      "Cluster": 1,
+      "Size": 70,
+      "Study_Hours": -3.72,
+      "Attendance": 7.8,
+      "Assignments_Score": -3.0,
+      "Exam_Score": 2.9,
+      "Projects_Score": 8.64
+    },
+    {
+      "Cluster": 2,
+      "Size": 46,
+      "Study_Hours": 3.76,
+      "Attendance": 5.1,
+      "Assignments_Score": -2.88,
+      "Exam_Score": -7.91,
+      "Projects_Score": -3.3
+    },
+    {
+      "Cluster": 3,
+      "Size": 37,
+      "Study_Hours": 0.47,
+      "Attendance": -0.32,
+      "Assignments_Score": -9.68,
+      "Exam_Score": -4.12,
+      "Projects_Score": 0.96
+    }
+  ],
+  "clustered_rows": 190
+}
